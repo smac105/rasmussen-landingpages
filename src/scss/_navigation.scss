@@ -1,0 +1,775 @@
+@import 'variables';
+
+// ============================================================================
+// NAVIGATION STYLES
+// ============================================================================
+
+// Skip Link (Accessibility)
+// ----------------------------------------------------------------------------
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  z-index: 999;
+  padding: 1rem;
+  background-color: $primary;
+  color: $wht;
+  text-decoration: none;
+
+  &:focus {
+    left: 0;
+    top: 0;
+  }
+}
+
+.visually-hidden-focusable:not(:focus):not(:focus-within) {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+// Header
+// ----------------------------------------------------------------------------
+#header {
+  position: relative;
+  z-index: 1000;
+  padding: 1rem 0;
+
+  @media (min-width: 992px) {
+    padding: 1.5rem 0;
+  }
+}
+
+.header-wrapper {
+  align-items: center;
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 1rem;
+
+  @media (min-width: 992px) {
+    padding: 0 2rem;
+  }
+}
+
+// Logo
+// ----------------------------------------------------------------------------
+#header-main-logo {
+  flex-shrink: 0;
+
+  a {
+    display: block;
+    line-height: 0;
+    text-decoration: none;
+  }
+}
+
+.cc-logo {
+  width: 180px;
+  height: auto;
+
+  @media (min-width: 768px) {
+    width: 220px;
+  }
+
+  @media (min-width: 992px) {
+    width: 260px;
+  }
+
+  // Logo color variations
+  &.cc-logo-heritage {
+    .shield-outline {
+      fill: $primary;
+    }
+
+    .shield-lake {
+      fill: $secondary-active;
+    }
+
+    .shield-mtns {
+      fill: $primary-alt;
+    }
+
+    .wordmark {
+      fill: $primary;
+    }
+  }
+}
+
+// Main Navigation
+// ----------------------------------------------------------------------------
+#header-main-nav {
+  ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 0.5rem;
+
+    @media (min-width: 768px) {
+      gap: 1rem;
+    }
+  }
+
+  li {
+    margin: 0;
+  }
+}
+
+// Header Scroll CTA Links
+// ----------------------------------------------------------------------------
+.header-scroll-cta {
+  display: none;
+
+  @media (min-width: 992px) {
+    display: flex;
+    align-items: center;
+  }
+
+  a {
+    padding: 0.5rem 1rem;
+    color: $gray-dk;
+    text-decoration: none;
+    font-size: 0.9375rem;
+    transition: color 0.2s ease;
+
+    &:hover {
+      color: $blue;
+    }
+  }
+}
+
+// Phone and Chat Icons
+// ----------------------------------------------------------------------------
+.main-nav-phone,
+.main-nav-chat {
+  display: flex;
+  align-items: center;
+}
+
+// Main Nav Buttons
+// ----------------------------------------------------------------------------
+.main-nav-link {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 0.875rem;
+  font-family: $sansserif;
+  color: $gray-dk;
+  text-decoration: none;
+  transition: all 0.2s ease;
+
+  @media (min-width: 768px) {
+    font-size: 0.9375rem;
+    padding: 0.75rem 1.25rem;
+  }
+
+  .btn-label {
+    @media (max-width: 767px) {
+      display: none;
+    }
+  }
+
+  .icon {
+    font-size: 1.25rem;
+  }
+
+  // State management
+  .default-state {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .active-state {
+    display: none;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  &[aria-expanded="true"] {
+    .default-state {
+      display: none;
+    }
+
+    .active-state {
+      display: flex;
+    }
+  }
+
+  &:hover {
+    color: $blue;
+  }
+
+  &:focus {
+    outline: 2px solid $blue;
+    outline-offset: 2px;
+  }
+}
+
+.btn-stripped {
+  background: none;
+  border: none;
+  padding: 0;
+  // font: inherit;
+  cursor: pointer;
+  outline: inherit;
+}
+
+// Navigation Panels
+// ----------------------------------------------------------------------------
+.main-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background-color: $wht;
+  z-index: 999;
+  overflow-y: auto;
+  transform: translateY(-100%);
+  opacity: 0;
+  visibility: hidden;
+  transition: transform 0.3s ease, opacity 0.3s ease, visibility 0.3s ease;
+
+  &.active {
+    transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
+}
+
+.main-nav-wrapper {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+
+  @media (min-width: 992px) {
+    padding: 3rem 2rem;
+  }
+}
+
+.main-nav-panel-primary {
+  padding: 0;
+
+  @media (min-width: 992px) {
+    padding-right: 2rem;
+  }
+}
+
+.main-nav-panel-secondary {
+  padding: 0;
+
+  @media (min-width: 992px) {
+    padding-left: 2rem;
+  }
+}
+
+// Panel Header
+// ----------------------------------------------------------------------------
+.panel-header {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: $primary;
+  margin-bottom: 2rem;
+
+  @media (min-width: 768px) {
+    font-size: 2rem;
+  }
+}
+
+// Navigation Tabs
+// ----------------------------------------------------------------------------
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  &[data-mobile-scroll] {
+    @media (max-width: 991px) {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+
+      &::-webkit-scrollbar {
+        display: none;
+      }
+    }
+  }
+}
+
+.nav-item {
+  margin: 0;
+  padding: 0;
+}
+
+.nav-link {
+  display: block;
+  padding: 0.75rem 1.5rem;
+  color: $gray-dk;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9375rem;
+  border-bottom: 3px solid transparent;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+
+  @media (min-width: 768px) {
+    font-size: 1rem;
+    padding: 1rem 1.5rem;
+  }
+
+  &:hover {
+    color: $blue;
+    border-bottom-color: $blue;
+  }
+
+  &.active {
+    color: $primary;
+    border-bottom-color: $secondary;
+  }
+
+  &:focus {
+    outline: 2px solid $blue;
+    outline-offset: 2px;
+  }
+}
+
+.list-divider {
+  width: 2px;
+  height: 2rem;
+  background-color: $gray-10;
+  margin: 0.5rem 1rem;
+
+  @media (max-width: 991px) {
+    height: 1.5rem;
+    margin: 0.75rem 0.5rem;
+  }
+}
+
+// Tab Content
+// ----------------------------------------------------------------------------
+.tab-content {
+  padding: 2rem 0;
+}
+
+.tab-pane {
+  display: none;
+
+  &.show {
+    display: block;
+  }
+
+  &.active {
+    display: block;
+  }
+}
+
+// Icon Grid Lists
+// ----------------------------------------------------------------------------
+.list-icon-grid {
+  ul {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+    @media (min-width: 576px) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media (min-width: 992px) {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+    }
+  }
+
+  li {
+    margin: 0;
+  }
+
+  a {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.75rem;
+    text-decoration: none;
+    color: $gray-dk;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+
+    &:hover {
+      background-color: $secondary-active;
+      color: $primary;
+    }
+
+    i, svg {
+      flex-shrink: 0;
+      font-size: 1.5rem;
+      color: $blue;
+      width: 2rem;
+      text-align: center;
+    }
+
+    .link-label {
+      font-weight: 600;
+      font-size: 0.9375rem;
+    }
+  }
+}
+
+// Search Form
+// ----------------------------------------------------------------------------
+#site-search {
+  margin-bottom: 3rem;
+}
+
+.search-wrapper {
+  position: relative;
+  max-width: 600px;
+
+  input[type="search"] {
+    width: 100%;
+    padding: 1rem 4rem 1rem 1.5rem;
+    font-size: 1.125rem;
+    border: 2px solid $gray-20;
+    border-radius: 50px;
+    font-family: $sansserif;
+
+    &:focus {
+      outline: none;
+      border-color: $blue;
+    }
+
+    &::placeholder {
+      color: $gray-40;
+    }
+  }
+
+  button[type="submit"] {
+    position: absolute;
+    right: 0.5rem;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 3rem;
+    height: 3rem;
+    border: none;
+    background: $blue;
+    color: $wht;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s ease;
+
+    &:hover {
+      background-color: $blue-dk;
+    }
+
+    i {
+      font-size: 1.125rem;
+    }
+  }
+}
+
+// Popular Links
+// ----------------------------------------------------------------------------
+.main-nav-popular-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  li {
+    margin-bottom: 0.75rem;
+  }
+
+  a {
+    font-size: 1.125rem;
+    color: $gray-dk;
+    text-decoration: none;
+    font-weight: 600;
+
+    &:hover {
+      color: $blue;
+      text-decoration: underline;
+    }
+  }
+}
+
+// Brand Link
+// ----------------------------------------------------------------------------
+.show-for-sr, .show-on-focus {
+    position: absolute !important;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    clip-path: inset(50%);
+    border: 0;
+}
+.brand-link {
+  p {
+    line-height: 1.2;
+    margin: 0;
+  }
+
+  a {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1;
+    color: $primary;
+    text-decoration: none;
+
+    @media (min-width: 768px) {
+      font-size: 2.5rem;
+    }
+
+    &:hover {
+      color: $blue;
+    }
+  }
+}
+
+// Big Buttons Nav
+// ----------------------------------------------------------------------------
+.main-nav-big-buttons {
+  .nav-link {
+    font-size: 1.25rem;
+    font-weight: 700;
+    padding: 1.5rem;
+    border-bottom: 4px solid transparent;
+
+    @media (min-width: 768px) {
+      font-size: 1.5rem;
+      padding: 2rem;
+    }
+
+    &.active {
+      border-bottom-color: $yellow;
+    }
+
+    .main-nav-btn-helper {
+      display: block;
+      font-size: 0.875rem;
+      font-weight: 400;
+      color: $gray-60;
+      margin-top: 0.25rem;
+    }
+  }
+}
+
+// Secondary/Tertiary Navigation
+// ----------------------------------------------------------------------------
+.main-nav-secondary {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  > li {
+    border-bottom: 1px solid $gray-10;
+
+    &:last-child {
+      border-bottom: none;
+    }
+  }
+
+  .main-nav-link-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    > a {
+      flex: 1;
+      padding: 1rem 0;
+      font-size: 1.125rem;
+      font-weight: 600;
+      color: $primary;
+      text-decoration: none;
+
+      &:hover {
+        color: $blue;
+      }
+    }
+
+    .btn-stripped {
+      padding: 1rem;
+      margin-left: 1rem;
+
+      .btn-decor-circular {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 2rem;
+        height: 2rem;
+        border-radius: 50%;
+        background-color: $gray-10;
+        transition: all 0.2s ease;
+
+        .icon {
+          font-size: 1rem;
+          transition: transform 0.2s ease;
+        }
+      }
+
+      &:not(.collapsed) .icon {
+        transform: rotate(180deg);
+      }
+
+      &:hover .btn-decor-circular {
+        background-color: $blue;
+        color: $wht;
+      }
+    }
+  }
+}
+
+.main-nav-tertiary {
+  list-style: none;
+  margin: 0;
+  padding: 1rem 0 1rem 1.5rem;
+  display: none;
+
+  &.show {
+    display: block;
+  }
+
+  li {
+    margin-bottom: 0.5rem;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  a {
+    font-size: 0.9375rem;
+    color: $gray-dk;
+    text-decoration: none;
+
+    &:hover {
+      color: $blue;
+      text-decoration: underline;
+    }
+  }
+}
+
+// CTA Buttons in Nav
+// ----------------------------------------------------------------------------
+.main-nav-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+}
+
+// Message in Nav
+// ----------------------------------------------------------------------------
+.main-nav-message {
+  background-color: $beige;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+
+  i {
+    font-size: 2rem;
+    color: $blue;
+    margin-right: 1rem;
+  }
+
+  p {
+    margin: 0;
+    flex: 1;
+  }
+}
+
+// Utility Menu
+// ----------------------------------------------------------------------------
+.main-nav-utility {
+  list-style: none;
+  margin: 2rem 0 0 0;
+  padding: 2rem 0 0 0;
+  border-top: 1px solid $gray-10;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+
+  li {
+    margin: 0;
+  }
+
+  a {
+    font-size: 0.875rem;
+    color: $gray-60;
+    text-decoration: none;
+
+    &:hover {
+      color: $blue;
+      text-decoration: underline;
+    }
+  }
+}
+
+// Accessibility Jump Links
+// ----------------------------------------------------------------------------
+.accessibility-jump {
+  position: absolute;
+  left: -9999px;
+  z-index: 1;
+
+  &:focus {
+    left: 1rem;
+    bottom: 1rem;
+    background: $primary;
+    color: $wht;
+    padding: 0.75rem 1.5rem;
+    text-decoration: none;
+    border-radius: 4px;
+  }
+}
+
+// Mobile Specific
+// ----------------------------------------------------------------------------
+@media (max-width: 991px) {
+  .main-nav {
+    padding-top: 4rem;
+  }
+}
+
+// Animation helpers
+// ----------------------------------------------------------------------------
+[data-fade-up] {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+
+  &.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

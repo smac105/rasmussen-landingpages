@@ -1,0 +1,215 @@
+/* = = = = = = = = = 
+Areas of study 
+= = = = = = = = = */
+.img-area {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 7px;
+}
+
+.areas-of-study-button {
+  transition: all 2s ease-in;
+}
+.areas-simple {
+  padding: 25px;
+  color: $primary;
+  background: rgb(166, 206, 57);
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+.areas-of-study-wrap {
+  /*padding: 15px;*/
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-gap: 20px;
+  margin-bottom: 15px;
+  transition: all 2s ease-in;
+  .area-item {
+    /*padding: 10px;*/
+    background: $blk;
+    position: relative;
+    /*border-radius: 4px;*/
+      -webkit-transition: all 1s ease-in-out;
+    -moz-transition: all 1s ease-in-out;
+    -ms-transition: all 1s ease-in-out;
+    -o-transition: all 1s ease-in-out;
+    transition: all 1s ease-in-out;
+
+    display: grid;
+    grid-template-columns: 1fr;
+  /*  border-radius: 4px;
+    border: 2px solid $gray-10;*/
+    border-radius: 9px;
+    margin-bottom: 20px;
+    .area-img-wrap {
+      min-height: 250px;
+    }
+    .area-content {
+      display: grid;
+      align-items: center;
+      align-content: center;
+      padding: 9px 9px 9px 13px;
+      position: absolute;
+      bottom: 0px;
+      background: rgba(0, 71, 18, 0.75);
+      z-index: 998;
+      width: 100%;
+      left: 0px;
+      transition: all 0.25s ease-in-out;
+      height: auto;
+      height: 60px;
+      border-radius: 0px 0px 6px 6px;
+      h4 {
+        font-size: 20px;
+        font-size: 2.0rem;
+        line-height: 1.0;
+        color: white;
+      }
+      p {
+        font-size: 1.4rem;
+        line-height: 1.2;
+        margin-bottom: 20px;
+        transition: all 1.5s ease-in-out;
+        animation: fade-in linear;
+      }
+      .hidden a {
+        transition: all 1.0s ease-in-out;
+        opacity: 0.0;
+      }
+      &:hover {
+        width: 100%;
+        height: 100%;
+        background: rgba(0,71,18,0.9);
+        transition: all 0.25s ease-in-out;
+        animation: fade-in linear;
+        cursor: pointer;
+        border-radius: 7px;
+        /*background: linear-gradient(180deg, rgba(0,0,0,0.5) 0px, rgba(0,0,0,1.0) 40px), url('../images/grid-pattern.svg') bottom center no-repeat;*/
+        .hidden p, .hidden a {
+          transition: all 1.0s ease-in-out;
+          animation: fade-in linear 1.0s;
+          opacity: 1.0;
+        }
+      }
+    }
+    &:hover {
+      background: $primary;
+      color: $blk;
+      box-shadow: none;
+      cursor: pointer;
+    }
+  }
+}
+ 
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    /*scale: 0.8;*/
+  }
+  to {
+    opacity: 1.0;
+    /*scale: 1.0;*/
+  }
+}
+.hidden {
+  opacity: 0.0;
+  display: none;
+  -webkit-transition: all 1s ease-in-out;
+  -moz-transition: all 1s ease-in-out;
+  -ms-transition: all 1s ease-in-out;
+  -o-transition: all 1s ease-in-out;
+  transition: all 1s ease-in-out;
+}
+.areas-of-study-wrap .area-item .area-content:hover > .hidden {
+  opacity: 1.0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  position: relative;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  -webkit-transition: all 1s ease-in-out;
+  -moz-transition: all 1s ease-in-out;
+  -ms-transition: all 1s ease-in-out;
+  -o-transition: all 1s ease-in-out;
+  transition: all 1s ease-in-out;
+}
+
+.chevron-wrap {
+  display: none;
+}
+.chevron {
+  /*background-position: 0 0;*/
+  fill: $wht;
+  width: 2rem;
+}
+.area-item-explore {
+  background: $gray-dk !important;
+  color: white;
+}
+.area-item .chevron-wrap {
+  display: none;
+  color: white;
+}
+
+.degree-level .program-name, .online-inperson .program-name {
+  display: block;
+  font-size: 14px;
+  text-transform: uppercase;
+  padding: 4px 9px;
+  font-weight: bold;
+}
+.learn-more-wrap {
+  text-align: center;
+  background: white;
+  border-radius: 0px 0px 4px 4px;
+  padding: 4px;
+  display: grid;
+  align-items: center;
+  .small-title {
+    display: block;
+  }
+  i {
+    display: none;
+  }
+}
+@media (max-width: 991px) {
+  .areas-of-study-wrap {
+    /*padding: 15px;*/
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 600px) {
+  .areas-of-study-wrap {
+    display: grid;
+    grid-gap: 20px;
+    .area-item {
+      margin-bottom: 0px;
+      .area-content {
+        border-radius: 9px 0px 0px 9px;
+        &:hover {
+          width: auto;
+          height: 60px;
+          background: rgba(0,0,0,0.9);
+          transition: all 0.25s ease-in-out;
+          animation: none;
+          cursor: pointer;
+          /*background: linear-gradient(180deg, rgba(0,0,0,0.5) 0px, rgba(0,0,0,1.0) 40px), url('../images/grid-pattern.svg') bottom center no-repeat;*/
+        }
+        .learn-more-wrap .small-title {
+          display: none;
+          i {
+            display: block;
+            font-size: 20px;
+            color: $gray-10;
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,221 @@
+// Reset
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+} 
+html {
+  font-size: 62.5%;
+}
+body {
+  background-color: $bg-color;
+  position: static;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  overflow-x: hidden;
+  font-family: $body-text-family;
+  font-weight: 400;
+  font-size: 18px;
+  font-size: 1.8rem;
+  color: $text-color;
+  line-height: 1.6;
+  p, .p {
+    /*font-family: "Barlow Semi Condensed", "Helvetica Neue", Arial, sans-serif;*/
+    font-family: $body-text-family;
+    font-weight: 400;
+    font-size: 18px;
+    font-size: 1.8rem;
+    color: $text-color;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+
+    
+  }
+}
+// body {
+//   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+// }
+
+img {
+  display: block;
+  max-width: 100%;
+}
+strong {
+  font-weight: 700;
+}
+
+
+ul {
+  list-style: disc;
+  margin-bottom: 2.5rem;
+}
+ol, ul {
+     padding-left: 0rem; 
+}
+p, .p {
+  font-family: $body-text-family;
+  font-weight: 400;
+  font-size: 20px;
+  font-size: 2.0rem;
+  line-height: 1.7;
+  margin-bottom: 2.5rem;
+}
+
+dt {
+  font-weight: 700;
+}
+
+dd {
+  margin: 0 1.5em 1.5em;
+}
+
+/* Make sure embeds and iframes fit their containers. */
+embed,
+iframe,
+object {
+  max-width: 100%;
+}
+
+img {
+  height: auto;
+  max-width: 100%;
+}
+
+figure {
+  margin: 1em 0;
+}
+
+table {
+  margin: 0 0 1.5em;
+  width: 100%;
+}
+strong {
+  font-weight: 700;
+}
+
+/* Links
+--------------------------------------------- */
+a {
+  color: $secondary;
+}
+
+a:visited {
+  color: $primary-alt;
+}
+
+a:hover,
+a:focus,
+a:active {
+  color: $secondary-alt;
+}
+
+a:focus {
+  outline: thin dotted;
+}
+
+a:hover,
+a:active {
+  outline: 0;
+}
+
+a:active {
+  -webkit-tap-highlight-color: transparent;
+  -webkit-tap-highlight-color: transparent;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+/* Forms
+--------------------------------------------- */
+button,
+input[type="button"],
+input[type="reset"],
+input[type="submit"] {
+  border: 1px solid;
+  border-color: #ccc #ccc #bbb;
+  border-radius: 3px;
+  background: #e6e6e6;
+  color: rgba(0, 0, 0, 0.8);
+  line-height: 1;
+  padding: 0.6em 1em 0.4em;
+}
+
+button:hover,
+input[type="button"]:hover,
+input[type="reset"]:hover,
+input[type="submit"]:hover {
+  border-color: #ccc #bbb #aaa;
+}
+
+button:active,
+button:focus,
+input[type="button"]:active,
+input[type="button"]:focus,
+input[type="reset"]:active,
+input[type="reset"]:focus,
+input[type="submit"]:active,
+input[type="submit"]:focus {
+  border-color: #aaa #bbb #bbb;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="url"],
+input[type="password"],
+input[type="search"],
+input[type="number"],
+input[type="tel"],
+input[type="range"],
+input[type="date"],
+input[type="month"],
+input[type="week"],
+input[type="time"],
+input[type="datetime"],
+input[type="datetime-local"],
+input[type="color"],
+textarea {
+  color: #333;
+  /*border: 1px solid #ccc;*/
+  border: 0px;
+  border-radius: 0px;
+  padding: 14px;
+  // background: #f4f4f4;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="url"]:focus,
+input[type="password"]:focus,
+input[type="search"]:focus,
+input[type="number"]:focus,
+input[type="tel"]:focus,
+input[type="range"]:focus,
+input[type="date"]:focus,
+input[type="month"]:focus,
+input[type="week"]:focus,
+input[type="time"]:focus,
+input[type="datetime"]:focus,
+input[type="datetime-local"]:focus,
+input[type="color"]:focus,
+textarea:focus {
+  color: #111;
+}
+.form-control, .form-select {
+  width: 100%;
+  padding: 14px;
+  font-size: 1.6rem;
+  border: none;
+  border-radius: 0px;
+}
+/* Bootstrap Adjustment */
+.container, .container-fluid, .container-lg, .container-md, .container-sm, .container-xl, .container-xxl {
+  --bs-gutter-x: 2.0rem;
+  --bs-gutter-y: 0;
+  padding-right: var(--bs-gutter-x);
+  padding-left: var(--bs-gutter-x);
+}

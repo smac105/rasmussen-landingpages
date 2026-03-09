@@ -1,0 +1,111 @@
+.promotion-overlay {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	background: rgba(0, 0, 0, 0.75);
+	z-index: 997;
+	opacity: 0;
+	visibility: hidden;
+	transition: opacity 0.5s ease, visibility 0.5s ease;
+	&.active {
+		opacity: 1;
+		visibility: visible;
+	}
+}
+
+.promotion-pullout-wrap {
+	position: relative;
+	-webkit-transition: all .5s ease;
+	transition: all .5s ease;
+	.promotion-pullout {
+		width: 300px;
+		height: 200px;
+		border-radius: 100px 0 0 100px;
+		box-shadow: 0px 4px 10px rgba(0,0,0,0.25);
+		border: 2px solid $wht;
+		border-right: 0px;
+		position: absolute;
+		right: 0;
+		top: -100px;
+		background: $blue;
+		padding: 25px;
+		display: flex;
+		flex-direction: row;
+		gap: 10px;
+		align-items: center;
+		color: $wht;
+		h3 {
+			font-weight: 600;
+			margin-bottom: 10px;
+			line-height: 1.0;
+		}
+		p {
+			font-weight: 400;
+			font-size: 1.4rem;
+			line-height: 1.0;
+			color: $wht;
+			font-style: italic;
+		}
+		i {
+			font-size: 40px;
+		}
+	}
+	.promotion-pullout-alt {
+		margin-top: -350px;
+	}
+}
+.promotion-pullout-content {
+	-webkit-transition: all .5s ease;
+	box-shadow: 0px 4px 10px rgba(0,0,0,0.25);
+	transition: all .5s ease;
+	padding: 25px;
+	background: $wht;
+	border: 9px solid $blue;
+	position: absolute;
+	z-index: 998;
+	width: 100%;
+	min-height: 550px;
+	top: -275px;
+	right: -100%;
+	display: grid;
+	align-items: center;
+	grid-template-columns: 1.5fr 1fr;
+	.img-wrap {
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		border-radius: 7px;
+	}
+	.content {
+		padding: 35px 40px;
+	}
+	&.active {
+		right: 0;
+		top: -275px;
+	}
+	.promotion-close {
+		position: absolute;
+		background: $blue;
+		display: grid;
+		justify-content: center;
+		align-items: center;
+		width: 50px;
+		height: 50px;
+		top: -8px;
+		right: -8px;
+		font-size: 30px;
+		color: $wht;
+		cursor: pointer;
+		transition: transform 0.2s ease;
+		border-radius: 0px 0px 0px 9px;
+		&:hover {
+			transform: scale(1.1);
+		}
+	}
+}
+.promotion-pullout-content-alt {
+	margin-top: -350px;
+	grid-template-columns: 2.5fr 1fr;
+}

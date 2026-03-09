@@ -1,0 +1,356 @@
+// Early Childhood Education Page Styles
+
+// Hero Section
+.ece-hero {
+    padding: 120px 0 80px;
+    position: relative;
+    overflow: hidden;
+
+    .hero-content {
+        p.hero-intro {
+            font-size: 1.8rem;
+            line-height: 1.5;
+            margin-bottom: 30px;
+        }
+
+        .hero-features {
+            font-size: 1.4rem;
+            opacity: 0.9;
+        }
+    }
+
+    .hero-image-wrapper {
+        padding: 2rem;
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 15px;
+        backdrop-filter: blur(10px);
+
+        img {
+            border-radius: 10px;
+            width: 100%;
+        }
+    }
+}
+
+// Overview Section
+.ece-overview {
+    padding: 80px 0;
+
+    .section-intro {
+        font-size: 1.8rem;
+        color: #666;
+        max-width: 800px;
+        margin: 0 auto;
+    }
+
+    .feature-card {
+        padding: 4rem;
+        border-radius: 10px;
+        height: 100%;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+
+        .feature-icon {
+            margin-bottom: 3rem;
+            font-size: 4rem;
+
+            &.tertiary-icon {
+                color: $tertiary;
+            }
+
+            &.secondary-icon {
+                color: $secondary;
+            }
+
+            &.blue-icon {
+                color: $blue;
+            }
+        }
+
+        p {
+            font-size: 1.6rem;
+            line-height: 1.6;
+        }
+    }
+}
+
+// Programs Section
+.ece-programs {
+    padding: 80px 0;
+
+    .section-intro {
+        font-size: 1.8rem;
+        color: #666;
+        max-width: 700px;
+        margin: 0 auto;
+    }
+
+    .program-card {
+        padding: 5rem;
+        border-radius: 15px;
+        height: 100%;
+
+        &.associate-card {
+            border: 3px solid $tertiary;
+        }
+
+        &.bachelor-card {
+            border: 3px solid $secondary;
+        }
+
+        p {
+            font-size: 1.6rem;
+            line-height: 1.6;
+        }
+
+        ul {
+            font-size: 1.6rem;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+    }
+
+    .transfer-credits-card {
+        padding: 4rem;
+        border-radius: 10px;
+
+        p {
+            font-size: 1.6rem;
+            margin-bottom: 20px;
+        }
+    }
+}
+
+// Careers Section
+.ece-careers {
+    padding: 80px 0;
+
+    .section-intro {
+        font-size: 1.8rem;
+        max-width: 800px;
+        margin: 0 auto;
+        opacity: 0.9;
+    }
+
+    .career-tabs {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+
+        .career-tab {
+            background: white;
+            border: 2px solid transparent;
+            border-radius: 10px;
+            padding: 2rem;
+            text-align: left;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+
+            h4 {
+                margin: 0;
+                color: $primary;
+                // font-size: 1.8rem;
+                transition: all 0.3s ease;
+            }
+
+            &:hover {
+                border-color: $secondary;
+                transform: translateX(5px);
+            }
+
+            &.active {
+                background: $secondary;
+                border-color: $secondary;
+
+                h4 {
+                    color: $primary;
+                }
+            }
+        }
+    }
+
+    .career-content {
+        background: white;
+        border-radius: 10px;
+        padding: 4rem;
+        display: none;
+
+        &.active {
+            display: block;
+        }
+
+        h3 {
+            // font-size: 2.8rem;
+        }
+
+        h5 {
+            // font-size: 1.8rem;
+            font-weight: 600;
+        }
+
+        p {
+            font-size: 1.6rem;
+            line-height: 1.6;
+            color: #666;
+        }
+        .career-list-wrap {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-gap: 20px;
+        }
+        .career-list {
+            list-style: none;
+            padding: 0;
+
+            li {
+                font-size: 1.6rem;
+                line-height: 1.4;
+                padding-left: 2.5rem;
+                position: relative;
+                margin-bottom: 1rem;
+
+                &:before {
+                    content: "\f00c";
+                    font-family:  "Font Awesome 6 Pro";
+                    font-weight: 900;
+                    position: absolute;
+                    left: 0;
+                    color: $secondary;
+                }
+            }
+        }
+    }
+
+    .salary-stats-card {
+        // padding: 5rem;
+        border-radius: 15px;
+        // background: white;
+
+        .stat-value {
+            font-size: 6rem;
+            font-weight: 700;
+            line-height: 1;
+        }
+
+        .stat-label {
+            font-size: 1.6rem;
+            margin-top: 10px;
+        }
+
+        .stat-disclaimer {
+            font-size: 1.2rem;
+            color: #666;
+        }
+    }
+}
+
+// Testimonial Section
+.ece-testimonial {
+    padding: 80px 0;
+
+    .quote-icon {
+        font-size: 6rem;
+        color: $secondary;
+        line-height: 1;
+    }
+
+    blockquote {
+        p {
+            font-size: 2.4rem;
+            line-height: 1.5;
+            font-weight: 500;
+            margin-bottom: 30px;
+        }
+
+        footer {
+            font-size: 1.8rem;
+
+            span {
+                color: #666;
+            }
+        }
+    }
+}
+
+// CTA Section
+.ece-cta {
+    padding: 80px 0;
+
+    .cta-text {
+        font-size: 1.8rem;
+        margin-bottom: 0;
+    }
+
+    .cta-button {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+
+// Footer Section
+.ece-footer {
+    background: $primary;
+    color: white;
+    padding: 40px 0 20px;
+
+    .ece-footer-logo {
+        width: 100%;
+        max-width: 200px;
+        height: auto;
+
+        path {
+            fill: white !important;
+        }
+
+        #Shield_Outline {
+            fill: white !important;
+        }
+
+        #shields_text polygon,
+        #shields_text path {
+            fill: $primary !important;
+        }
+    }
+
+    .ece-footer-contact {
+        p {
+            font-size: 1.6rem;
+            margin: 0;
+
+            a {
+                color: white;
+                text-decoration: none;
+                transition: color 0.3s ease;
+
+                &:hover {
+                    color: $secondary;
+                }
+            }
+
+            i {
+                color: $secondary;
+                margin-right: 8px;
+            }
+        }
+    }
+
+    .ece-footer-disclaimer {
+        font-size: 1.2rem;
+        color: rgba(255, 255, 255, 0.8);
+        line-height: 1.6;
+
+        a {
+            color: rgba(255, 255, 255, 0.9);
+            text-decoration: underline;
+            transition: color 0.3s ease;
+
+            &:hover {
+                color: $secondary;
+            }
+        }
+    }
+
+    .border-top {
+        border-color: rgba(255, 255, 255, 0.2) !important;
+    }
+}

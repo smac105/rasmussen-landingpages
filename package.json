@@ -1,0 +1,32 @@
+{
+  "name": "rasmussen-lp-redesign",
+  "version": "1.0.0",
+  "description": "Rasmussen University Landing Page Redesign - Simple HTML/CSS dev environment with partials",
+  "main": "index.js",
+  "scripts": {
+    "start": "gulp",
+    "build": "NODE_ENV=production gulp"
+  },
+  "author": "Scott McKay",
+  "license": "ISC",
+  "devDependencies": {
+    "autoprefixer": "^10.4.21",
+    "browser-sync": "^3.0.4",
+    "del": "^6.1.1",
+    "gulp": "^5.0.1",
+    "gulp-clean-css": "^4.3.0",
+    "gulp-file-include": "^2.3.0",
+    "gulp-if": "^3.0.0",
+    "gulp-imagemin": "^4.1.0",
+    "gulp-plumber": "^1.2.1",
+    "gulp-postcss": "^10.0.0",
+    "gulp-sass": "^6.0.1",
+    "gulp-sourcemaps": "^2.6.5",
+    "gulp-uglify": "^3.0.2",
+    "imagemin-gifsicle": "^7.0.0",
+    "imagemin-mozjpeg": "^9.0.0",
+    "imagemin-optipng": "^8.0.0",
+    "imagemin-svgo": "^7.1.0",
+    "sass": "^1.90.0"
+  }
+}

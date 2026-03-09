@@ -1,0 +1,40 @@
+.img-campus-wrap {
+	position: relative;
+	.img-campus-top {
+		position: absolute;
+		left: -45px;
+		top: -265px;
+		width: 450px;
+		border-radius: 7px;
+		box-shadow: 0px 4px 10px rgba(0,0,0,0.25);
+	}
+	.img-campus-bottom {
+		position: absolute;
+		right: 15px;
+		top: -50px;
+		width: 390px;
+		border-radius: 7px;
+		box-shadow: 0px 4px 10px rgba(0,0,0,0.25);
+	}
+}
+.three-callouts {
+	display: flex;
+	flex-direction: row;
+	gap: 10px;
+	justify-content: space-between;
+	.big-number {
+		color: $wht;
+		font-weight: 700;
+		font-size: 85px;
+		font-size: 8.5rem;
+		line-height: 1.0;
+		text-align: center;
+	}
+	.description {
+		color: $wht;
+		font-size: 22px;
+		line-height: 1.0;
+		text-align: center;
+		font-weight: 600;
+	}
+}

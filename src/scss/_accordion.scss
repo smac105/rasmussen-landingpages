@@ -1,0 +1,106 @@
+/* FAQ STYLES */
+.accordion-wrap {
+  padding-right: 40px;
+}
+.accordion {
+  background: none;
+  margin-bottom: 50px;
+  .lead {
+    margin-bottom: 0px;
+  }
+/*  p {
+    font-size: 16px;
+    line-height: 1.2em;
+  }*/
+  button {
+    p {
+      font-family: $sansserif;
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 0px;
+      text-align: left;
+    }
+  }
+  & > .card {
+    /*border-bottom: 1px solid #d2d2d2;*/
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.15);
+    border-radius: 9px;
+    & > .card-header {
+      /*border-bottom: 1px solid $primary;*/
+      color: $primary;
+      & > .collapsed {
+        background: linear-gradient(0deg, rgba(170, 170, 170, 0.15), #ffffff);
+        background: white;
+        /*border-bottom: 1px solid rgba(0,0,0,0.3);*/
+        text-shadow: 0px 1px 2px #ffffff;
+        &:hover {
+          background: linear-gradient(180deg, rgba(106,179,79, 0.15), rgba(106,179,79, 0.15));
+        }
+      }
+    }
+  }
+  .card {
+    background: none;
+    border: none;
+    margin-bottom: 20px;
+  }
+}
+.card-header {
+  padding: 0px;
+  margin-bottom: 0;
+  background: none;
+  border: none;
+  button {
+    padding: 2.5rem 1.75rem;
+    background: #ffffff;
+    border-radius: 9px;
+    box-shadow: none;
+    display: grid;
+    grid-template-columns: auto 30px;
+    width: 100%;
+    justify-content: start;
+  }
+  .btn-block[aria-expanded=true] {
+    color: $primary;
+    border-radius: 9px 9px 0px 0px;
+  }
+}
+.card-body {
+  border-top: 2px solid $primary-alt;
+  /*background: rgba(0, 0, 0, 0.05);*/
+  background: white;
+  padding: 1.75rem;
+  border-radius: 0px 0px 9px 9px;
+  p, ul li {
+    /*font-family: $sansserif;*/
+    font-size: 16px;
+    font-size: 1.6rem;
+  }
+}
+.btn.focus, .btn:focus {
+  box-shadow: none;
+}
+.btn-block[aria-expanded="true"] {
+  color: $primary;
+  .fa-arrow-down {
+    transform: rotate(180deg);
+  }
+}
+.fa-chevron-up {
+  height: 25px;
+  position: absolute;
+  right: 15px;
+  top: 25px;
+  transition: .2s;
+  font-size: 26px;
+  transition: all 0.3s ease;
+  color: $red;
+}
+.btn-block {
+  &.collapsed {
+    .fa-chevron-up {
+      transform: rotate(180deg);
+      color: #6ab34f;
+    }
+  }
+}

@@ -1,0 +1,31 @@
+.section-repeat {
+  padding-top: 40px;
+  padding-bottom: 45px;
+}
+.section-repeat-sm {
+  padding-top: 30px;
+  padding-bottom: 25px;
+}
+.section-cta {
+	background: $secondary;
+}
+.section-campuses {
+	min-height: 600px;
+	display: grid;
+	align-items: center;
+	.content {
+		background: $wht;
+		padding: 35px 40px;
+		border-radius: 9px;
+	}
+}
+.section-campuses-sub {
+	min-height: 300px;
+	display: grid;
+	align-items: center;
+	.content {
+		background: $wht;
+		padding: 35px 40px;
+		border-radius: 9px;
+	}
+}

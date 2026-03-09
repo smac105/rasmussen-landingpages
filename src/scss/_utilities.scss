@@ -1,0 +1,89 @@
+
+.vintage-envelope {
+    padding: 2rem; /* Inner padding for content */
+    border: 1rem solid transparent; /* Creates space for the background border */
+    background: 
+        /* Inner white background for the content area */
+        linear-gradient(white, white) padding-box, 
+        /* The repeating airmail stripe pattern */
+        repeating-linear-gradient(
+            -45deg,
+            #C8102E 0,       /* Red start */
+            #C8102E 12.5%,   /* Red end */
+            #ffffff 0,       /* White start */
+            #ffffff 25%,     /* White end */
+            #3492b8 0,       /* Blue start */
+            #3492b8 37.5%,   /* Blue end */
+            #ffffff 0,       /* White start */
+            #ffffff 50%      /* White end */
+        ) 
+        /* Background position and size */
+        0 / 5rem 5rem; 
+    /* font-family: Baskerville, Palatino, serif;  Vintage-style font */
+    line-height: 1.6;
+}
+
+.u-ccp {
+  background: linear-gradient(to top,transparent 0,transparent 5px,rgba(182,159,213,0.35) 0,rgba(182,159,213,0.35) 25%,transparent 25%,transparent 100%);
+}
+.u-ccp-dk {
+  background: linear-gradient(to top,transparent 0,transparent 5px,rgba(59,30,106,0.35) 0,rgba(59,30,106,0.35) 25%,transparent 25%,transparent 100%);
+}
+.u-red {
+	text-decoration: underline;
+    text-decoration-thickness: .099em;
+    text-underline-offset: 4px;
+    text-decoration-color: $red;
+}
+.u-green {
+	text-decoration: underline;
+    text-decoration-thickness: .099em;
+    text-underline-offset: 4px;
+    text-decoration-color: $green;
+}
+.u-blue {
+	text-decoration: underline;
+    text-decoration-thickness: .099em;
+    text-underline-offset: 4px;
+    text-decoration-color: $blue;
+}
+
+/* Highlights */
+.green-highlight {
+    display: inline-block;
+    span {
+    	display: inline-block;
+	    color: #2a1900;
+	    position: relative;
+	    z-index: 1;
+	    /* font-style: italic; */
+	    font-weight: 600;
+	    background-color: rgba(0, 255, 20, 0.5);
+	    &:before {
+	    	content: "";
+		    position: absolute;
+		    top: 0;
+		    bottom: 0;
+		    left: -5px;
+		    right: -5px;
+		    background-color: rgba(0, 255, 20, 0.5);
+		    border-radius: 20% 25% 20% 24%;
+		    transform: skew(-9deg);
+		    z-index: -1;
+	    }
+    }
+}
+
+/* Chevrons */
+.chev-one, .chev-two, .chev-three {
+	// font-weight: 900;
+}
+.chev-one {
+    color: rgba(12, 137, 239, 0.3);
+}
+.chev-two {
+    color: rgba(12, 137, 239, 0.6);
+}
+.chev-three {
+	color: rgba(12, 137, 239, 0.9);
+}

@@ -1,0 +1,151 @@
+// Font Families:
+
+// Open Sans - font-family: "polymath", Calibri, "Gill Sans", "Gill Sans MT", "Myriad Pro", Myriad, "DejaVu Sans Condensed", "Liberation Sans", "Nimbus Sans L", Tahoma, Geneva, "Helvetica Neue", Helvetica, Arial, sans-serif;
+//   font-style: normal;
+// weights: 300, 400, 600, 700, 800.
+
+// BRAND COLORS:
+// #004712 - Rasmussen Dark Green | rgb: 0, 71, 18;
+// #9BAD4C - Rasmussen Light Green | rgb: 155, 173, 76;
+// #EEB111 - Rasmussen Gold | rgb: 238, 177, 17;
+
+// SECONDARY COLORS:
+// #A6CE39 - Lime Green | rgb: 166, 206, 57;
+// #414042 - Gray | rgb: 65, 64, 66;
+// #F9DDA9 - Light Yellow | rgb: 249, 222, 169
+
+// TERTIARY/SUPPORT COLORS:
+// #cb283d - red | rgb: 203, 40, 61;
+// #008aaf - light blue | rgb: 0, 138, 255;
+
+$title: "Rasmussen University - Online and On Campus | Rasmussen University";
+
+// BRAND COLORS
+$primary: #004712; //rgb(0,71,18) Rasmussen Dark Green | rgb: 0, 71, 18;
+$primary-alt: #a6ce39;
+$primary-active: #c7df86;
+
+$secondary: #eeb111; // Rasmussen Gold | rgb: 238, 177, 17;
+$secondary-alt: #6d8d8a;
+$secondary-active: #f9dda9;
+
+$tertiary: #9bad4c; // Rasmussen Light Green | rgb: 155, 173, 76;
+$faded-green: #b5c9bb;
+
+// UTILITY COLORS
+$red: #cd1900;
+$blue: #0071ce; // #0fa2e2 HONDROS BLUE
+$blue-dk: #034880;
+$green: #50c43c; //#449a24 #6ab34f
+$yellow: #fdbb00;
+$orange: #fd6300;
+
+$blk: #000000;
+$wht: #ffffff;
+
+$beige: #f5f2ef;
+
+$gray-10: #d2d2d2;
+$gray-20: #b0b0b0;
+$gray-40: #8c8c8c;
+$gray-60: #6d6d6d;
+$gray-70: #797979;
+$gray-dk: #272727;
+
+$sansserif: "polymath", Calibri, "Gill Sans", "Gill Sans MT", "Myriad Pro", Myriad, "DejaVu Sans Condensed", "Liberation Sans", "Nimbus Sans L", Tahoma, Geneva, "Helvetica Neue", Helvetica, Arial, sans-serif;
+// Polymath weights: 200, 400, 600, 800, 900
+
+$heading-text-family: "polymath-display", Calibri, "Gill Sans", "Gill Sans MT", "Myriad Pro", Myriad, "DejaVu Sans Condensed", "Liberation Sans", "Nimbus Sans L", Tahoma, Geneva, "Helvetica Neue", Helvetica, Arial, sans-serif;
+// Polymath Display weights: 100, 300, 400, 600, 800
+
+// $serif: "polymath", Calibri, "Gill Sans", "Gill Sans MT", "Myriad Pro", Myriad, "DejaVu Sans Condensed", "Liberation Sans", "Nimbus Sans L", Tahoma, Geneva, "Helvetica Neue", Helvetica, Arial, sans-serif;
+
+$body-text-family: "polymath", Calibri, "Gill Sans", "Gill Sans MT", "Myriad Pro", Myriad, "DejaVu Sans Condensed", "Liberation Sans", "Nimbus Sans L", Tahoma, Geneva, "Helvetica Neue", Helvetica, Arial, sans-serif;
+// Polymath Display weights: 200, 500, 800
+
+$text-color: $gray-dk;
+$bg-color: $wht;
+$container-width: 1200px;
+
+// font weights: 100,300,400,600,700
+
+/* COLORS */
+.primary { color: $primary !important; }
+.primary-alt { color: $primary-alt !important; }
+.primary-active { color: $primary-active !important; }
+
+.secondary { color: $secondary !important; }
+.secondary-alt { color: $secondary-alt !important; }
+.secondary-active { color: $secondary-active !important; }
+
+.white { color: $wht !important; }
+.black { color: $blk !important; }
+
+.blue {color: $blue !important; }
+.green {color: $green !important; }
+.yellow {color: $yellow !important; }
+.orange {color: $orange !important; }
+.red {color: $red !important; }
+
+.gray1 { color: rgba(255,255,255,0.6) !important; }
+.gray2 { color: rgba(255,255,255,0.4) !important; }
+.gray3 { color: rgba(255,255,255,0.2) !important; }
+
+.gray-alt1 { color: rgba(0,0,0,0.6) !important; }
+.gray-alt2 { color: rgba(0,0,0,0.4) !important; }
+.gray-alt3 { color: rgba(0,0,0,0.2) !important; }
+
+/* BG COLORS */
+.primary-bg { background: $primary; }
+.primary-alt-bg { background: $primary-alt; }
+.primary-active-bg { background: $primary-active; }
+
+.secondary-bg { background: $secondary; }
+.secondary-alt-bg { background: $secondary-alt; }
+.secondary-active-bg { background: $secondary-active; }
+
+.tertiary-bg { background: $tertiary; }
+
+.beige-bg { background: $beige; }
+.black-bg { background: $blk; }
+
+.blue-bg { background: $blue; }
+.green-bg { background: $green; }
+.yellow-bg { background: $yellow; }
+.orange-bg { background: $orange; }
+.red-bg { background: $red; }
+
+
+// Root SCSS VARIABLES
+:root {
+	--primary: #{$primary};
+	--primary-alt: #{$primary-alt};
+	--secondary: #{$secondary};
+	--secondary-alt: #{$secondary-alt};
+
+	--blue: #{$blue};
+	--green: #{$green};
+	--yellow: #{$yellow};
+	--orange: #{$orange};
+	--red: #{$red};
+
+	--white: #{$wht};
+	--gray-10: #{$gray-10};
+	--gray-20: #{$gray-20};
+	--gray-40: #{$gray-40};
+	--gray-60: #{$gray-60};
+	--gray-70: #{$gray-70};
+	--gray-dk: #{$gray-dk};
+
+	--red: #{$red};	
+	--green: #{$green}; 
+	--orange: #{$orange};
+	--yellow: #{$yellow};
+	--blue: #{$blue};
+}
+
+// SITE VARIABLES
+$mainlogoColor: $primary;
+$white-box-border: none;
+
+$border-radius: 9px;

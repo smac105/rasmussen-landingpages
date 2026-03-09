@@ -1,0 +1,98 @@
+/* Display */
+h1, h2, h3, h4, h5, h6 {
+  text-rendering: optimizelegibility;
+  line-height: 1.2em;
+  font-family: $heading-text-family;
+}
+h1 {
+  font-size: 65px;
+  font-size: 6.5rem;
+  font-weight: 700;
+  line-height: 1.0;
+  sup {
+    top: -28px;
+    font-size: 2rem;
+    line-height: 0;
+    vertical-align: baseline;
+    font-weight: 300;
+  }
+}
+h1 .large-span {
+  font-size: 80px;
+  font-size: 8.0rem;
+  color: #77bc20;
+  font-weight: 700;
+}
+
+/* Headline */
+/*h1 {
+  font-size: 45px;
+  font-size: 4.4rem;
+  font-weight: 900;
+  line-height: 1.1em;
+}*/
+
+/* Title */
+h2 {
+  font-size: 58px;
+  font-size: 5.8rem;
+  line-height: 1.0;
+  font-weight: 700;
+}
+h1, h2 { margin-bottom: 25px; }
+
+/* SubTitle */
+h3 {
+  font-size: 36px;
+  font-size: 3.6rem;
+  line-height: 1.0;
+  font-weight: 700;
+}
+h4 {
+  font-size: 24px;
+  font-size: 2.4rem;
+  line-height: 1.0;
+  font-weight: 500;
+}
+h3, h4 { 
+  margin-bottom: 25px;
+  font-weight: 500;
+}
+h5 {
+  font-size: 20px;
+  font-size: 2.0rem;
+  line-height: 1.0;
+  font-weight: 500;
+}
+@media (max-width: 768px) {
+  h1 {
+    font-size: 38px;
+    font-size: 3.8rem;
+    font-weight: 600;
+    line-height: 1.1;
+  }
+  h1 .large-span {
+    font-size: 55px;
+    font-size: 5.5rem;
+    color: #cd1900;
+    font-weight: 700;
+  }
+  h2 {
+    font-size: 32px;
+    font-size: 3.2rem;
+  }
+  h3 {
+    font-size: 26px;
+    font-size: 2.6rem;
+  }
+  h4 {
+    font-size: 20px;
+    font-size: 2.0rem;
+    line-height: 1.2em;
+  }
+}
+
+.heading-flex-link {
+  display: flex;
+  justify-content: space-between;
+}

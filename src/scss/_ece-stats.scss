@@ -1,0 +1,112 @@
+// ECE Statistics Module Styles
+.ece-stats-section {
+    padding: 30px 0;
+
+    .row > [class*="col-"] {
+        position: relative;
+
+        // Add white divider to the right of each column
+        &::after {
+            content: '';
+            position: absolute;
+            right: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            height: 80%;
+            width: 2px;
+            background-color: white;
+        }
+
+        // Remove divider from last column on mobile (2 columns)
+        &:nth-child(2n)::after {
+            display: none;
+        }
+
+        // On desktop (4 columns), show all dividers except the last one
+        @media (min-width: 992px) {
+            &:nth-child(2n)::after {
+                display: block;
+            }
+            &:nth-child(4n)::after {
+                display: none;
+            }
+        }
+    }
+}
+.ece-stats-section-alt {
+    box-shadow: rgba(0, 0, 0, 0.18) 0px 4px 24px;
+    background: rgba(255, 255, 255, 0.07);
+    border-width: 1px;
+    border-style: solid;
+    border-color: rgba(255, 255, 255, 0.15);
+    border-image: initial;
+    border-radius: var(--r-xl);
+    overflow: hidden;
+    padding: 15px;
+    border-radius: 9px;
+    margin-bottom: 10px;
+    margin-top: 45px;
+    > [class*="col-"] {
+        position: relative;
+
+        // Add white divider to the right of each column
+        &::after {
+            content: '';
+            position: absolute;
+            right: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            height: 100%;
+            width: 2px;
+            background-color: rgba(255,255,255,0.15);
+        }
+
+        // Remove divider from last column on mobile (2 columns)
+        &:nth-child(2n)::after {
+            display: none;
+        }
+
+        // On desktop (4 columns), show all dividers except the last one
+        @media (min-width: 992px) {
+            &:nth-child(2n)::after {
+                display: block;
+            }
+            &:nth-child(4n)::after {
+                display: none;
+            }
+        }
+    }
+}
+
+.stat-item {
+    .stat-icon {
+        margin-bottom: 0.5rem;
+        font-size: 4rem;
+        color: $primary;
+    }
+
+    .stat-number {
+        color: $primary;
+        font-size: 5rem;
+        font-weight: 100;
+        font-family: $heading-text-family;
+        line-height: 1;
+        margin-bottom: 0px;
+    }
+
+    .stat-label {
+        color: $primary;
+        font-size: 1.6rem;
+        font-weight: 400;
+        // text-transform: uppercase;
+        letter-spacing: 1px;
+        margin-bottom: 0;        
+    }
+}
+.stat-sublabel {
+    font-size: 1.4rem;
+    font-weight: 500;
+    font-style: italic;
+    text-transform: none;
+    letter-spacing: 0;
+}
